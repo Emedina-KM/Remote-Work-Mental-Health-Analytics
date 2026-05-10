@@ -2,9 +2,9 @@
 
 ## Project Overview
 
-This project explores the relationship between remote work conditions and employee mental health using statistical analysis and machine learning techniques.
+This project analyzes how remote work conditions relate to employee work-life balance and mental health indicators using data preprocessing, statistical analysis, and machine learning models.
 
-The workflow includes:
+Main tasks performed in the analysis:
 - data preprocessing
 - missing value imputation
 - categorical encoding
@@ -13,7 +13,7 @@ The workflow includes:
 - predictive modeling
 - hyperparameter optimization
 
-Several machine learning models were evaluated to analyze employee work-life balance and remote work patterns.
+Multiple machine learning models, including Logistic Regression, Decision Trees, and Random Forest, were evaluated to identify patterns related to employee work-life balance.
 
 ---
 
@@ -44,14 +44,10 @@ remote-work-mental-health-analytics/
 
 ## Technologies Used
 
-- Python
-- Pandas
-- NumPy
-- Scikit-learn
-- Matplotlib
-- Seaborn
-- Jupyter Notebook
-- Imbalanced-learn
+- Data Analysis: Pandas, NumPy
+- Machine Learning: Scikit-learn, Imbalanced-learn
+- Visualization: Matplotlib, Seaborn
+- Environment: Jupyter Notebook
 
 ---
 
@@ -95,9 +91,9 @@ remote-work-mental-health-analytics/
 
 ## Reference Notebooks
 
-This repository also includes additional notebooks developed as part of the project workflow and learning process.
+This repository also includes supporting notebooks developed during the project workflow and learning process.
 
-These notebooks were created to explore, validate, and document the machine learning and preprocessing techniques later applied in the final analysis, including:
+These notebooks were used to explore, validate, and document preprocessing and machine learning techniques later applied in the final analysis, including:
 
 - Missing data imputation
 - Ordinal and One-Hot Encoding
@@ -115,7 +111,7 @@ All notebooks were independently developed using Python and Scikit-learn to rein
 1. Clone the repository
 
 ```bash
-git clone <your-repo-link>
+git clone https://github.com/Emedina-KM/Remote-Work-Mental-Health-Analytics.git
 ```
 
 2. Install dependencies
@@ -140,13 +136,13 @@ This notebook contains helper functions and utilities used during the preprocess
 
 ## Google Colab Access
 
-A Google Drive folder containing the main notebook and supporting reference notebooks is also available for users who prefer working with Google Colab:
+A shared Google Drive folder containing the main notebook and supporting reference notebooks is also available for users who prefer working with Google Colab:
 
 [Open Google Drive Folder](https://drive.google.com/drive/folders/1X-voEWHplztYLUgJ7MQzKpK2gok4Hm49?usp=sharing)
 
---
+---
 
-## CONCLUSIONS
+## Conclusions
 
 - Missing values in `Physical_Activity` and `Mental_Health_Condition` were handled using mode imputation.
 - Categorical variables were transformed using One-Hot Encoding, while numerical features were standardized using `StandardScaler`.
@@ -154,7 +150,7 @@ A Google Drive folder containing the main notebook and supporting reference note
 - Work-life balance was converted into a binary classification problem (Good/Poor) and modeled using Logistic Regression.
 - Oversampling and undersampling techniques improved class balance and allowed better evaluation of classification performance.
 - Decision Tree analysis revealed clear overfitting at higher `max_depth` values, with optimal performance achieved around depth 3–5.
-- Random Forest outperformed the single Decision Tree model, demonstrating stronger generalization and more stable predictive performance.
+- Random Forest outperformed the single Decision Tree model, showing more stable classification performance across the dataset.
 - `GridSearchCV` was successfully used to optimize Random Forest hyperparameters and improve model performance.
 
 ---
